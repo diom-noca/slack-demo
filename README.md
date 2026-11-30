@@ -1,10 +1,10 @@
 # Slack: update a message status and download the record
 
-The [Slack integration](https://noca.ai/integrations/slack/) connects Noca to Slack messages. This demo is a public page with three fictional messages. It does not sign in to a live Slack account.
+The [Slack integration](https://noca.ai/integrations/slack/) connects Noca to Slack messages. This demo is a public page that resembles the product, using mock data. It does not sign in to a live account.
 
 ## What the demo does
 
-The list has three fictional messages for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
+The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
 
 There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
 
@@ -26,7 +26,7 @@ flowchart LR
 ## The exact prompt
 
 ```text
-Create a public page that shows a Slack message list. Prefill three fictional messages for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Slack account. No login.
+Create a public page that looks like a Slack workspace named Harbor Support. Show a left sidebar with channels #general, #support, and #vendors. Open #support with a conversation: Maya Cohen at Harbor Analytics GmbH asks about invoice INV-2026-0142, a teammate replies, and the status is callback requested. Show sender, time, and message text. A Download button saves the conversation record. Do not connect a live Slack account. No login.
 ```
 
 ## How it works
