@@ -1,0 +1,50 @@
+repo: slack-demo
+title: Slack: update a message status and download the record
+github: https://github.com/diom-noca/slack-demo
+pages: https://diom-noca.github.io/slack-demo/
+one_liner: A prompt builds a public page with three Slack messages, and a download when a status changes.
+product: Slack Integration
+product_url: https://noca.ai/integrations/slack/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=slack-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=slack-demo
+sample_href:
+topics:
+  - slack
+  - integration
+  - no-code
+  - workflow-automation
+  - noca
+related:
+  products:
+    - name: Slack Integration
+      url: https://noca.ai/integrations/slack/
+    - name: Integration Platform
+      url: https://noca.ai/integration-automation/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+    - name: Noca MCP Server
+      url: https://noca.ai/mcp/
+  solution:
+    name: All solutions
+    url: https://noca.ai/solutions/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the message page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live Slack account?
+    a: No. It uses three fictional messages so the demo does not need a paid Slack account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+  - q: What should happen when a status changes?
+    a: The page should download an updated message record. A dialog with only Done is not enough for this demo.
+  - q: Can I run Slack actions from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server once a real Slack connection exists. This connector does not have its own MCP page. Do not paste a workspace URL or a Slack token into this repo.
+  - q: Why is there no Slack API script?
+    a: A local script would not show the Noca Slack integration. The published page is the demo. A live account can replace the sample messages later.
+  - q: How is this different from the Salesforce demo?
+    a: The Salesforce demo shows opportunities and stages. This demo shows Slack messages and statuses, using fictional data.
