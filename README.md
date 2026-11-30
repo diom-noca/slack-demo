@@ -4,23 +4,23 @@ The [Slack integration](https://noca.ai/integrations/slack/) connects Noca to Sl
 
 ## What the demo does
 
-The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
+The live page looks like a Slack workspace named Harbor Support. The sidebar has #general, #support, and #vendors. #support shows Maya Cohen at Harbor Analytics GmbH asking about invoice INV-2026-0142, a teammate reply, and the status callback requested. The Download button saves the conversation record.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+Open the live page at https://app.noca.ai/s/3BdFzmm.
 
 ## Flow
 
 ```mermaid
 flowchart LR
-  list[Slack message list] --> change[Change a status]
-  change --> file[Download updated record]
+  sidebar[Harbor Support channels] --> thread[#support conversation]
+  thread --> file[Download conversation record]
 ```
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one status and download the record.
+1. Open the live demo: https://app.noca.ai/s/3BdFzmm
+2. Open #support and download the conversation record.
+3. To rebuild it, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=slack-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page that looks like a Slack workspace named Harbor Support. Sho
 
 ## How it works
 
-The prompt asks for the message list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the Slack API. A real Slack connection can replace the records after the page works. When you publish the view URL, that link becomes the live demo.
+The prompt asks for a Slack-style workspace, not a live connection. Noca built the page from the mock conversation. This repository stores the prompt and the product links. It does not call the Slack API. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the message page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live page linked in this repo. It shows the Harbor Support workspace, with #general, #support, and #vendors. It does not connect to a live Slack account.
 
 ### Does this demo connect to a live Slack account?
 
@@ -45,7 +45,7 @@ No. It uses three fictional messages so the demo does not need a paid Slack acco
 
 ### What should happen when a status changes?
 
-The page should download an updated message record. A dialog with only Done is not enough for this demo.
+The page should download the conversation record. A dialog with only Done is not enough for this demo.
 
 ### Can I run Slack actions from Claude or ChatGPT?
 

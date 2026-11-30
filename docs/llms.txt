@@ -1,7 +1,8 @@
 # Slack: update a message status and download the record
 
-A prompt builds a public page with three Slack messages, and a download when a status changes.
+A public page that looks like the Harbor Support Slack workspace, with channels, a support conversation, and a conversation download.
 
+Live demo: https://app.noca.ai/s/3BdFzmm
 Product: https://noca.ai/integrations/slack/
 Source: https://github.com/diom-noca/slack-demo
 Organization: https://noca.ai/llms.txt
